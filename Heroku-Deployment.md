@@ -38,4 +38,9 @@ $ heroku create nameOfYourNewHerokuAppHere
 ```
 $ git remote add heroku <PASTE HERE THE GIT.HEROKU URL>
 ```
+- If you see 'fatal: heroku already exists' Don't worry continue on.
+- Finally push your code to Heroku
+```
+$ git push heroku master
+```
 
