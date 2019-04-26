@@ -1,4 +1,4 @@
-# For Coupled Apps
+# Deploying MERN Stack - Coupled
 
 - In index.js for the express server be sure your port is set to:
 ```javascript
